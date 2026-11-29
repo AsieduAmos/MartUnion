@@ -9,10 +9,10 @@ const Navbar = () => {
      <nav>
       <div className='bg-white shadow-2xl w-full h-18'>
         <div className='flex'>
-          <Image className='w-12 h-12 my-4 ml-22' src={icon} alt='' />
-          <p className='my-6 ml-4 font-extrabold text-3xl text-orange-500'>MartUnion</p>
+          <Image className='w-10 h-10 my-4 ml-22' src={icon} alt='' />
+          <p className='my-6 ml-4 font-extrabold text-2xl text-orange-600'>Mart<span className='text-green-900'>Union</span> </p>  
         </div>
-      
+        
       </div>
      </nav>
     </>
