@@ -1,4 +1,5 @@
 import React from 'react'
+import Link from 'next/link'
 import Image from 'next/image'
 import fashionLogo from '../public/images/fashionLogo1.jpg'
 import foodLogo from '../public/images/FoodLogo.jpg'
@@ -18,50 +19,105 @@ const ProductCategories = () => {
        <h2 className='text-green-950 lg:text-5xl text-7xl font-extrabold text-center lg:mt-10 mt-16 '
        >Product Categories</h2>
 
-       <div className='grid grid-cols-8 gap-6 px-14 mt-16'>
-
+       <div className='grid grid-cols-8 gap-4 px-12 mt-16'>
+         
+         <Link href='/products/fashion'>
          <div className=' '>
-            <Image src={fashionLogo} alt='Fashion Logo'  className='mx-auto rounded-full h-24 w-24'/>
-            <p className='text-center text-base text-black font-extrabold mt-4'>Fashion & Apparel</p>
+              <Image 
+              src={fashionLogo} alt='Fashion Logo'  
+              className='mx-auto rounded-full h-24 w-24'
+              />
+              <p className='text-center text-base text-black font-extrabold mt-4'>
+               Fashion & Apparel
+               </p>
+          </div>
+         </Link>
 
-         </div>
+          <Link href='/products/computers'>
           <div className=' '>
-            <Image src={computer} alt='Computer and Accessories logo'  className='mx-auto rounded-full h-24 w-24'/>
-            <p className='text-center text-lg text-black font-extrabold mt-4'>Computers & Accessories</p>
-
+            <Image
+             src={computer} alt='Computer and Accessories logo'
+             className='mx-auto rounded-full h-24 w-24'
+             />
+            <p className='text-center text-base text-black font-extrabold mt-4'>
+               Computers & Accessories
+            </p>
          </div>
+         </Link> 
+
+         <Link href='/products/food'>
           <div className=' '>
-            <Image src={foodLogo} alt='Food Logo'  className='mx-auto rounded-full h-28 w-28'/>
-            <p className='text-center text-lg text-black font-extrabold mt-4'>Food & Beverages</p>
-
+            <Image 
+            src={foodLogo} alt='Food Logo'  
+            className='mx-auto rounded-full h-28 w-28'
+            />
+            <p className='text-center text-base text-black font-extrabold mt-4'>
+               Food & Beverages
+            </p>
          </div>
+         </Link>
+
+         <Link href='/products/sports'>
           <div className=' '>
-            <Image src={sports} alt='sports logo'  className='mx-auto rounded-full h-24 w-24'/>
-            <p className='text-center text-lg text-black font-extrabold mt-4'> Sports</p>
+            <Image 
+            src={sports} alt='sports logo' 
+             className='mx-auto rounded-full h-26 w-26'
+            />
+            <p className='text-center text-base text-black font-extrabold mt-4'>
+                Sports
+            </p>
+          </div>
+         </Link>
 
-         </div>
+          <Link href='/products/beauty'>
           <div className=' '>
-            <Image src={beauty} alt='Beauty and Personal Care logo'  className='mx-auto rounded-full h-24 w-24'/>
-            <p className='text-center text-lg text-black font-extrabold mt-4'>Beauty & Personal Care</p>
+            <Image 
+            src={beauty} alt='Beauty and Personal Care logo' 
+             className='mx-auto rounded-full h-24 w-24'
+            />
+            <p className='text-center text-base text-black font-extrabold mt-4'>
+               Beauty & Personal Care
+            </p>
+          </div>
+         </Link>
 
-         </div>
-          <div className=' '>
-            <Image src={agriculture} alt='farmer watering product'  className='mx-auto rounded-full h-24 w-24'/>
-            <p className='text-center text-lg text-black font-extrabold mt-4'>Agriculture</p>
+          
+          <Link href='/products/agriculture'>
+           <div className=' '>
+            <Image 
+            src={agriculture} alt='farmer watering product' 
+             className='mx-auto rounded-full h-24 w-24'
+            />
+            <p className='text-center text-base text-black font-extrabold mt-4'>
+               Agriculture
+            </p>
+           </div>
+          </Link>
 
-         </div>
-          <div className=' '>
-            <Image src={phones} alt='phones and accessories'  className='mx-auto rounded-full h-24 w-24'/>
-            <p className='text-center text-lg text-black font-extrabold mt-4'>Phones & Accessories</p>
+          <Link href='/products/phones'>
+           <div className=' '>
+            <Image 
+            src={phones} alt='phones and accessories' 
+             className='mx-auto rounded-full h-24 w-24'
+             />
+            <p className='text-center text-base text-black font-extrabold mt-4'>
+               Phones & Accessories
+            </p>
+          </div>
+         </Link>
 
-         </div>
+          <Link href='/products/furniture'>
+           <div className=' '>
+            <Image 
+            src={furniture} alt='living room furniture' 
+             className='mx-auto rounded-full h-24 w-24'
+             />
+            <p className='text-center text-base text-black font-extrabold mt-4'>
+               Furniture
+            </p>
+            </div>
+          </Link>
 
-          <div className=' '>
-            <Image src={furniture} alt='living room furniture'  className='mx-auto rounded-full h-24 w-24'/>
-            <p className='text-center text-lg text-black font-extrabold mt-4'>Furniture</p>
-
-         </div>
-        
 
        </div>
     </div>
