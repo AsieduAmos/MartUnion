@@ -17,7 +17,7 @@ const Navbar = () => {
         </div>
 
           <ul className='flex items-center justify-center lg:gap-6 gap-6 lg:mt-[-40px] mt-[-60px] lg:text-base text-4xl font-normal 
-               text-green-900 '> 
+               text-green-900  '> 
             <Link href='/home'>
              <li>
                Home
@@ -38,7 +38,16 @@ const Navbar = () => {
                Contact
              </li>
             </Link>
+             <Link href='/seller'>
+             <li className='text-white bg-green-700 lg:text-sm text-4xl lg:font-normal font-bold rounded-lg ml-16 
+                  py-1 px-3 '>
+               Seller Portal
+             </li>
+            </Link>
+            
+            
           </ul>
+           
         
       </div>
      </nav>
