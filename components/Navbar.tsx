@@ -1,17 +1,44 @@
 import React from 'react'
 import Image from 'next/image'
 import icon from '../public/images/icon.png'
+import Link from 'next/link'
 
 
 const Navbar = () => {
   return (
     <>
      <nav>
-      <div className='bg-white shadow-2xl lg:w-full w-217 lg:h-18 h-40'>
-        <div className='flex'>
+      <div className='bg-white shadow-2xl lg:w-full w-217 lg:h-18 h-40 border-b border-green-900'>
+        <div className='flex  '>
           <Image className='lg:w-10 w-20 lg:h-10 h-20 lg:my-4 my-10 ml-20' src={icon} alt='' />
-          <p className='lg:my-6 my-12 lg:ml-4 ml-6 font-extrabold lg:text-2xl text-5xl  text-orange-600'>Mart<span className='text-green-900'>Union</span> </p>  
+          <p className='lg:my-6 my-12 lg:ml-4 ml-6 font-extrabold lg:text-2xl text-5xl text-orange-600'>
+            Mart<span className='text-green-900'>Union</span>
+          </p>  
         </div>
+
+          <ul className='flex items-center justify-center lg:gap-6 gap-6 lg:mt-[-40px] mt-[-60px] lg:text-base text-4xl font-normal 
+               text-green-900 '> 
+            <Link href='/home'>
+             <li>
+               Home
+             </li>
+            </Link>
+            <Link href='/products'>
+             <li>
+               Shop
+             </li>
+            </Link>
+            <Link href='/about'>
+             <li>
+               About Us
+             </li>
+            </Link>
+            <Link href='/contact'>
+             <li>
+               Contact
+             </li>
+            </Link>
+          </ul>
         
       </div>
      </nav>
