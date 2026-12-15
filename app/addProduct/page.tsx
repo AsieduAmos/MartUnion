@@ -12,10 +12,29 @@ const addProduct
         <form>
 
           <div>
+             <label htmlFor="imageUpload"
+             className='text-green-900 text-xl lg:text-base font-medium lg:font-semibold'>
+              
+              Product Image
+              <br />
+              </label>
+             <input 
+               className="border border-gray-300  w-40 py-4 px-2 bg-white focus:outline-none focus:ring-1 
+               focus:border-green-200 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
+
+               type="file" 
+               id="imageUpload" 
+               name="image" 
+               accept="image/*" 
+               required 
+  />
+          </div>
+
+          <div>
             <label htmlFor="name"
             className='text-green-900 text-xl lg:text-base font-medium lg:font-semibold'
             >
-                Product Name:
+                Product Name
             </label>
             <input 
               className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
@@ -97,7 +116,7 @@ const addProduct
             <label htmlFor="name"
             className='text-green-900 text-xl lg:text-base font-medium lg:font-semibold'
             >
-                Shop Name:
+                Shop Name
             </label>
             <input 
               className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
