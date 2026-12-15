@@ -5,7 +5,7 @@ const addProduct
   return (
     <>
       <div className='bg-white px-4 lg:mt-2 mt-4 lg:w-120 w-full lg:border-x lg:border-green-500 lg:rounded-lg 
-      lg:shadow-2xl lg:px-8 md:px-20 py-8 lg:mx-auto mb-12'>
+      lg:shadow-2xl lg:px-8 md:px-20 py-4 lg:mx-auto mb-12'>
         <h1 className='text-center text-green-900 mb-8 text-3xl lg:text-2xl font-semibold lg:font-bold'>
             Add Product
         </h1>
@@ -18,8 +18,8 @@ const addProduct
                 Product Name:
             </label>
             <input 
-              className="border border-gray-300 rounded-lg w-full py-4 px-3 bg-white focus:outline-none focus:ring-1 
-               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-3 mb-8"
+              className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
+               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
 
               type="text"
               id="name"
@@ -36,8 +36,8 @@ const addProduct
             </label>
 
             <textarea
-              className="border border-gray-300 rounded-lg w-full py-4 px-3 focus:outline-none focus:ring-1 
-              focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-3 mb-8"
+              className="border border-gray-300 rounded-lg w-full py-2 px-3 focus:outline-none focus:ring-1 
+              focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
 
               id="description"
               name="description"
@@ -58,8 +58,8 @@ const addProduct
             </label>
 
             <select 
-               className="border border-gray-300 rounded-lg w-full py-4 px-3 bg-white focus:outline-none focus:ring-1 
-               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-3 mb-8"
+               className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
+               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
 
               id="type"
               name="type"
@@ -82,8 +82,8 @@ const addProduct
               Price (GH₵):
             </label>
             <input 
-              className="border border-gray-300 rounded-lg w-full py-4 px-3 bg-white focus:outline-none focus:ring-1 
-               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-3 mb-8"
+              className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
+               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
 
               type="number" 
               id="price" 
@@ -92,6 +92,23 @@ const addProduct
               required />
           </div>
         </div>
+
+        <div>
+            <label htmlFor="name"
+            className='text-green-900 text-xl lg:text-base font-medium lg:font-semibold'
+            >
+                Shop Name:
+            </label>
+            <input 
+              className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
+               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
+
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Type the Shop name"
+              required />
+          </div>
 
          
 
