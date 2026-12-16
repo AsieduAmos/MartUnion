@@ -5,7 +5,7 @@ const addProduct
   return (
     <>
       <div className='bg-white px-4 lg:mt-2 mt-4 lg:w-120 w-full lg:border-x lg:border-green-500 lg:rounded-lg 
-      lg:shadow-2xl lg:px-8 md:px-20 py-4 lg:mx-auto mb-12'>
+      lg:shadow-2xl lg:px-8 md:px-20 py-4 lg:mx-5 mb-12'>
         <h1 className='text-center text-green-900 mb-8 text-3xl lg:text-2xl font-semibold lg:font-bold'>
             Add Product
         </h1>
