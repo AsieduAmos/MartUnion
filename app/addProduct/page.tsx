@@ -20,7 +20,7 @@ const addProduct
               </label>
              <input 
                className="border border-gray-300  w-40 py-4 px-2 bg-white focus:outline-none focus:ring-1 
-               focus:border-green-200 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
+               focus:border-green-200 lg:text-sm sm:text-sm md:text-xl text-gray-900 mb-3"
 
                type="file" 
                id="imageUpload" 
@@ -38,7 +38,7 @@ const addProduct
             </label>
             <input 
               className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
-               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
+               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mb-3"
 
               type="text"
               id="name"
@@ -56,7 +56,7 @@ const addProduct
 
             <textarea
               className="border border-gray-300 rounded-lg w-full py-2 px-3 focus:outline-none focus:ring-1 
-              focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
+              focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mb-3"
 
               id="description"
               name="description"
@@ -78,7 +78,7 @@ const addProduct
 
             <select 
                className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
-               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
+               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mb-3"
 
               id="type"
               name="type"
@@ -102,7 +102,7 @@ const addProduct
             </label>
             <input 
               className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
-               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
+               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mb-3"
 
               type="number" 
               id="price" 
@@ -120,7 +120,7 @@ const addProduct
             </label>
             <input 
               className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
-               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mt-2 mb-5"
+               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mb-3"
 
               type="text"
               id="name"
