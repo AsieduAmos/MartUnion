@@ -4,17 +4,13 @@ const addProduct
  = () => {
   return (
     <>
-      <div className='bg-white px-4 lg:mt-2 mt-4 lg:w-120 w-full lg:border-x lg:border-green-500 lg:rounded-lg 
-      lg:shadow-2xl lg:px-8 md:px-20 py-4 lg:mx-5 mb-12'>
-        <h1 className='text-center text-green-900 mb-8 text-3xl lg:text-2xl font-semibold lg:font-bold'>
-            Add Product
-        </h1>
+      <div className='bg-white px-4 lg:mt-2 mt-4 lg:w-100 w-full lg:border-x lg:border-green-500 lg:rounded-lg 
+       lg:px-8 md:px-20 py-3 lg:mx-15 mb-12 '>
+       
         <form>
-
           <div>
              <label htmlFor="imageUpload"
              className='text-green-900 text-xl lg:text-base font-medium lg:font-semibold'>
-              
               Product Image
               <br />
               </label>
@@ -135,7 +131,7 @@ const addProduct
 
           <button type="submit"
             className="bg-green-700 text-white py-2 px-4 rounded-lg hover:bg-green-800 focus:outline-none focus:ring-2 
-            focus:ring-green-500 focus:ring-offset-2 lg:text-sm sm:text-sm md:text-xl mt-4 lg:ml-40 md:ml-65 ml-32"
+            focus:ring-green-500 focus:ring-offset-2 lg:text-sm sm:text-sm md:text-xl mt-4 lg:ml-28 md:ml-65 ml-32"
           >
             Add Product
           </button>
