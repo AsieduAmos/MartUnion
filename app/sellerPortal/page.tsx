@@ -19,7 +19,7 @@ const sellerPortal = () => {
              </a>
 
              <a 
-               href="/viewProducts" 
+               href="/viewProduct" 
                target="content-frame" 
                className="p-2 text-green-800 hover:bg-green-800 hover:text-white transition
                   lg:text-sm text-xl font-light hover:border-r-6 border-orange-600"
