@@ -1,9 +1,12 @@
+import SellerPortalNavBar from '@/components/SellerPortalNavBar'
 import Link from 'next/link'
 import React from 'react'
+
 
 const sellerPortal = () => {
   return (
 <>
+    <SellerPortalNavBar />
     <div className="flex flex-col md:flex-row  h-screen w-full ">
          
           {/* Left Sidebar: Links List */}

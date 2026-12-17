@@ -2,7 +2,7 @@ import React from 'react'
 import Image from 'next/image'
 import icon from '../public/images/icon.png'
 
-const sellerPortalNavBar = () => {
+const SellerPortalNavBar = () => {
   return (
     <>
        <nav>
@@ -21,4 +21,4 @@ const sellerPortalNavBar = () => {
   )
 }
 
-export default sellerPortalNavBar
+export default SellerPortalNavBar
