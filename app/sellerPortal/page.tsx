@@ -1,9 +1,11 @@
 import SellerPortalNavBar from '@/components/SellerPortalNavBar'
-import Link from 'next/link'
+import  Link from 'next/link'
 import React from 'react'
 
 
 const sellerPortal = () => {
+
+
   return (
 <>
     <SellerPortalNavBar />
@@ -16,7 +18,7 @@ const sellerPortal = () => {
               href="/addProduct" 
               target="content-frame" 
               className="p-2 text-green-800 hover:bg-green-800 hover:text-white transition
-              hover:border-r-6 border-orange-600 lg:text-sm text-xl font-light "
+                  lg:text-sm text-xl font-light hover:border-r-6 border-orange-600"
            >
               Add Product
              </Link>
