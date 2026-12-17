@@ -125,6 +125,23 @@ const addProduct
               required />
           </div>
 
+          <div>
+            <label htmlFor="name"
+            className='text-green-900 text-xl lg:text-base font-medium lg:font-semibold'
+            >
+                Location
+            </label>
+            <input 
+              className="border border-gray-300 rounded-lg w-full py-2 px-3 bg-white focus:outline-none focus:ring-1 
+               focus:border-green-300 lg:text-sm sm:text-sm md:text-xl text-gray-900 mb-3"
+
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Type the shop location here"
+              required />
+          </div>
+
          
 
           
