@@ -7,7 +7,7 @@ const viewProduct = () => {
 <>
     <div className=' text-center items-center grid grid-cols-3 lg:w-3/4 w-full lg:h-16 h-28 border-y 
         border-green-600 lg:ml-15 mb-4 mt-6'>
-        <div>
+        <div >
            product image
         </div>
         <div className='text-center lg:text-lg text-xl text-green-900 lg:font-semibold 
