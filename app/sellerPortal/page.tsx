@@ -7,10 +7,10 @@ const sellerPortal = () => {
   return (
 <>
     <SellerPortalNavBar />
-    <div className="flex flex-col md:flex-row  h-screen w-full ">
+    <div className="flex flex-col md:flex-row mt-18 h-screen w-full ">
          
           {/* Left Sidebar: Links List */}
-        <aside className="w-full md:w-1/3 lg:w-1/6 bg-white border-r border-green-700 pt-4 pl-6 overflow-y-auto">
+        <aside className="w-full md:w-1/3 lg:w-1/6 bg-white border-r border-green-700 pt-6 pl-6 overflow-y-auto">
            <nav className="flex flex-col ">
              <Link
               href="/addProduct" 
@@ -42,7 +42,7 @@ const sellerPortal = () => {
         </aside>
 
         {/* Right Panel: Link Content */}
-        <main className="flex-1 mt-12 ">
+        <main className="flex-1 mt-4 ">
            <iframe 
              name="content-frame" 
              src="/addProduct" 
