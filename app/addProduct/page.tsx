@@ -1,7 +1,9 @@
+
 import React from 'react'
 
-const addProduct
- = () => {
+
+const addProduct = () => {
+
   return (
     <>
       <div className='bg-white px-4 lg:mt-2 mt-4 lg:w-100 w-full lg:border-x lg:border-green-500 lg:rounded-lg 
