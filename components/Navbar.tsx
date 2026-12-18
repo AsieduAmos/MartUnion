@@ -18,7 +18,8 @@ const Navbar = () => {
           </p>  
         </div>
 
-          <ul className='flex items-center justify-center lg:gap-6 gap-6 lg:mt-[-52px] mt-[-60px] lg:text-base text-4xl font-normal 
+           <div className='flex justify-center items-center lg:mt-[-58px] mt-[-60px]'>
+          <ul className='hidden lg:flex items-center justify-center lg:gap-6 gap-6  lg:text-base text-4xl font-normal 
                text-green-900 ml-80 '> 
             <Link href='/'>
              <li>
@@ -40,20 +41,26 @@ const Navbar = () => {
                Contact
              </li>
             </Link>
-             <Link href='/sellerPortal'>
-             <li className='text-white bg-orange-600 lg:text-sm text-4xl lg:font-normal font-bold rounded-2xl ml-26 
-                  py-2 px-3 '>
-               Seller Portal
-             </li>
-            </Link>
-
-            <li className='ml-40 '>
-             <Link href='/'>
-             <Image className='lg:w-8 w-20 lg:h-8 h-20 text-end' src={AcountIcon1} alt='' />
-             </Link>
-            </li>
-
+           
          </ul>
+
+         <div className='flex gap-26'>
+            <div>
+              <Link href='/sellerPortal'
+                 className='text-white bg-orange-600 lg:text-sm text-4xl lg:font-normal font-bold
+                rounded-2xl ml-44 py-2 px-3 '>
+               Seller Portal
+            </Link>
+            </div>
+            
+             <Link href='/'>
+            <div className='flex font-semibold'>
+             <Image className='lg:w-8 w-20 lg:h-8 h-20 text-end' src={AcountIcon1} alt='' />
+             <p className='mt-1'>Account</p>
+            </div>
+            </Link>
+         </div>
+        </div> 
            
         
       </div>
