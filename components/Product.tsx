@@ -30,96 +30,10 @@ const Product = () => {
                     </p>
     
                 </div>
-               <div className='shadow-2xl rounded-b-lg bg-white lg:w-55 w-95 lg:h-70 md:h-120h-150 mb-12'>
-                    <Image 
-                    src={GhanaSlippers} alt='Ghana Made Slippers For Men'  
-                    className='mx-auto w-full lg:h-40 h-60  object-cover'
-                    />
-                    <p className='text-center lg:text-sm md:text-2xl text-4xl text-gray-600 lg:font-semibold font-extrabold lg:mt-4 mt-8'>
-                        Ghana Made Slippers For Men
-                    </p>
-                    <p className=' text-center lg:text-sm md:text-xl text-3xl text-gray-700 lg:font-medium font-bold lg:mt-4 mt-8 mb-4 '>
-                        Authentic Footwear Ventures
-                       
-                    </p>
-                    
-                    <p className='text-center lg:text-lg md:text-3xl text-5xl text-green-900 lg:font-bold font-extrabold lg:mt-4 mt-8 mb-4 '>
-                        GH₵200.00
-                    </p>
-    
-                </div>
-              <div className='shadow-2xl rounded-b-lg bg-white lg:w-55 w-95 lg:h-70 md:h-120 h-150 mb-12'>
-                    <Image 
-                    src={GhanaSlippers} alt='Ghana Made Slippers For Men'  
-                    className='mx-auto w-full lg:h-40 h-60  object-cover'
-                    />
-                    <p className='text-center lg:text-sm md:text-2xl text-4xl text-gray-600 lg:font-semibold font-extrabold lg:mt-4 mt-8'>
-                        Ghana Made Slippers For Men
-                    </p>
-                    <p className=' text-center lg:text-sm md:text-xl text-3xl text-gray-700 lg:font-medium font-bold lg:mt-4 mt-8 mb-4 '>
-                        Authentic Footwear Ventures
-                       
-                    </p>
-                    
-                    <p className='text-center lg:text-lg md:text-3xl text-5xl text-green-900 lg:font-bold font-extrabold lg:mt-4 mt-8 mb-4 '>
-                        GH₵200.00
-                    </p>
-    
-                </div>
-                <div className='shadow-2xl rounded-b-lg bg-white lg:w-55 w-95 lg:h-70 md:h-120 h-150 mb-12'>
-                    <Image 
-                    src={GhanaSlippers} alt='Ghana Made Slippers For Men'  
-                    className='mx-auto w-full lg:h-40 h-60  object-cover'
-                    />
-                    <p className='text-center lg:text-sm md:text-2xl text-4xl text-gray-600 lg:font-semibold font-extrabold lg:mt-4 mt-8'>
-                        Ghana Made Slippers For Men
-                    </p>
-                    <p className=' text-center lg:text-sm md:text-xl text-3xl text-gray-700 lg:font-medium font-bold lg:mt-4 mt-8 mb-4 '>
-                        Authentic Footwear Ventures
-                       
-                    </p>
-                    
-                    <p className='text-center lg:text-lg md:text-3xl text-5xl text-green-900 lg:font-bold font-extrabold lg:mt-4 mt-8 mb-4 '>
-                        GH₵200.00
-                    </p>
-    
-                </div>
-              <div className='shadow-2xl rounded-b-lg bg-white lg:w-55 w-95 lg:h-70 md:h-120 h-150 mb-12'>
-                    <Image 
-                    src={GhanaSlippers} alt='Ghana Made Slippers For Men'  
-                    className='mx-auto w-full lg:h-40 h-60  object-cover'
-                    />
-                    <p className='text-center lg:text-sm md:text-2xl text-4xl text-gray-600 lg:font-semibold font-extrabold lg:mt-4 mt-8'>
-                        Ghana Made Slippers For Men
-                    </p>
-                    <p className=' text-center lg:text-sm md:text-xl text-3xl text-gray-700 lg:font-medium font-bold lg:mt-4 mt-8 mb-4 '>
-                        Authentic Footwear Ventures
-                       
-                    </p>
-                    
-                    <p className='text-center lg:text-lg md:text-3xl text-5xl text-green-900 lg:font-bold font-extrabold lg:mt-4 mt-8 mb-4 '>
-                        GH₵200.00
-                    </p>
-    
-                </div>
-               <div className='shadow-2xl rounded-b-lg bg-white lg:w-55 w-95 lg:h-70 md:h-120 h-150 mb-12'>
-                    <Image 
-                    src={GhanaSlippers} alt='Ghana Made Slippers For Men'  
-                    className='mx-auto w-full lg:h-40 h-60  object-cover'
-                    />
-                    <p className='text-center lg:text-sm md:text-2xl text-4xl text-gray-600 lg:font-semibold font-extrabold lg:mt-4 mt-8'>
-                        Ghana Made Slippers For Men
-                    </p>
-                    <p className=' text-center lg:text-sm md:text-xl text-3xl text-gray-700 lg:font-medium font-bold lg:mt-4 mt-8 mb-4 '>
-                        Authentic Footwear Ventures
-                       
-                    </p>
-                    
-                    <p className='text-center lg:text-lg md:text-3xl text-5xl text-green-900 lg:font-bold font-extrabold lg:mt-4 mt-8 mb-4 '>
-                        GH₵200.00
-                    </p>
-    
-                </div>
+             
+             
+                
+              
             
         </div>
     </div>
