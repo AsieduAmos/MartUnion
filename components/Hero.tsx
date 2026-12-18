@@ -8,7 +8,7 @@ const Hero = () => {
   return (
     <>
     <div className='grid lg:grid-cols-2 grid-cols-1 mt-20'>
-      <div className='bg-green-950 lg:h-90 h-130 pl-14 flex w-216'>
+      <div className='bg-green-950 lg:h-90 h-130 pl-14 flex lg:w-full w-218'>
         <div>
           <h2 className='text-white lg:text-3xl text-5xl font-bold lg:pt-16 pt-20 lg:mb-2 mb-4  '>Find What You Love,</h2>
           <h2 className='text-orange-600 lg:text-4xl text-6xl font-bold lg:mb-2 mb-4 '> Get It Fast</h2>
@@ -18,15 +18,15 @@ const Hero = () => {
           EXPLORE COLLECTION
           </Link>
         </div>
-        <Image className='lg:w-80 w-105 lg:h-90 h-115 lg:my-2 my-4 ml-2' src={bagsHills} alt='' />
+        <Image className='lg:w-80 w-105 lg:h-90 h-115 lg:my-2 my-4' src={bagsHills} alt='' />
       </div>
-      <div className=' lg:h-90 h-130 lg:w-169 w-216 '>
+      <div className=' lg:h-90 h-130 lg:w-169 lg:w-full w-218 '>
         <Image className='w-full h-full' src={Desktop} alt=''/>
 
       </div>
       
     </div>
-    <div className='bg-amber-100 lg:h-16 h-40 lg:w-339 w-213 mx-1 lg:mt-10 mt-14 rounded-lg flex lg:gap-20 gap-5 text-green-950 lg:text-sm text-3xl 
+    <div className='bg-amber-100 lg:h-16 h-40 w-full lg:mt-10 mt-14 rounded-lg flex lg:gap-20 gap-5 text-green-950 lg:text-sm text-3xl 
        lg:font-bold font-extrabold lg:py-6 py-10 lg:px-70 px-10 '>
         <p>Zero Hassle</p>
         <p>Premium Quality</p>
