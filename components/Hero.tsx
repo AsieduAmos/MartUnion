@@ -7,7 +7,7 @@ import Link from 'next/link'
 const Hero = () => {
   return (
     <>
-    <div className='grid lg:grid-cols-2 grid-cols-1 mt-20'>
+    <div className='grid lg:grid-cols-2 grid-cols-1 mt-26'>
       <div className='bg-green-950 lg:h-90 h-130 pl-14 flex lg:w-full w-218'>
         <div>
           <h2 className='text-white lg:text-3xl text-5xl font-bold lg:pt-16 pt-20 lg:mb-2 mb-4  '>Find What You Love,</h2>
