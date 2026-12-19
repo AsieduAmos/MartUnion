@@ -29,17 +29,17 @@ const Navbar = () => {
             </Link>
             <Link href='/products'>
              <li>
-               Shop
+               Products
              </li>
             </Link>
             <Link href='/about'>
              <li>
-               About Us
+               Contact
              </li>
             </Link>
             <Link href='/contact'>
              <li>
-               Contact
+               About Us
              </li>
             </Link>
            
@@ -56,7 +56,7 @@ const Navbar = () => {
             
              <Link href='/'>
             <div className='flex font-semibold'>
-             <Image className='lg:w-8 w-20 lg:h-8 h-20 text-end' src={AcountIcon1} alt='' />
+             <Image className='lg:w-8 w-20 lg:h-8 h-20 ' src={AcountIcon1} alt='' />
              <p className='mt-1'>Account</p>
             </div>
             </Link>
