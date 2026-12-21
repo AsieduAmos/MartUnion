@@ -46,7 +46,6 @@ const [isOpen, setIsOpen] = useState(false);
           </p>  
         </div>
         </div>
-        
          
           {/* Desktop Navigation */}
         <div className='flex justify-center items-center lg:mt-[-58px] md:mt-[-85px] mt-[-110px]'>
@@ -93,7 +92,27 @@ const [isOpen, setIsOpen] = useState(false);
          </div>
         </div> 
 
-         
+          {/* Mobile Dropdown Menu */}
+         {isOpen && (
+        <div className=" lg:hidden id=mobile-menu bg-green-950 w-98 h-500 text-white border-t border-gray-100
+              shadow-inner mt-2 md:text-2xl text-4xl font-medium ">
+           <div className=" px-10 pt-10 md:space-y-8 space-y-14 flex flex-col ">
+            <Link href="/sellerPortal" className="text-white bg-orange-600 rounded-xl py-4 px-2 md:w-40 w-60 mt-6 " 
+            onClick={() => setIsOpen(false)}>Seller Portal</Link>
+            <Link href="/" className=" " 
+            onClick={() => setIsOpen(false)}>Home</Link>
+             <Link href="/" className=" " 
+            onClick={() => setIsOpen(false)}>Products</Link>
+             <Link href="/" className=" " 
+            onClick={() => setIsOpen(false)}>Contact</Link>
+             <Link href="/" className=" " 
+            onClick={() => setIsOpen(false)}>About Us</Link>
+              
+           </div>
+
+        </div>
+      )}
+        
 
            
         
