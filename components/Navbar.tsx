@@ -14,10 +14,9 @@ const [isOpen, setIsOpen] = useState(false);
     <>
      <nav>
      
-      <div className='fixed top-0 left-0 z-50 bg-white shadow-2xl w-full lg:h-18 h-40 border-b border-green-200 '>
+      <div className='fixed top-0 left-0 z-50 bg-white shadow-2xl w-full lg:h-18 md:h-26 h-38 border-b border-green-200 '>
         
-        
-        <div className='flex'>
+        <div className='flex gap-5'>
           {/* Mobile Hamburger Button */}
             <div className="flex lg:hidden lg:ml-0 ml-6">
             <button
@@ -40,9 +39,9 @@ const [isOpen, setIsOpen] = useState(false);
             </button>
           </div>
           {/* Logo Section */}
-        <div className='flex  '>
+        <div className='flex   '>
           <Image className='lg:flex hidden lg:w-10 w-20 lg:h-10 h-20 lg:my-4 my-10 ml-20' src={icon} alt='' />
-          <p className='lg:my-6 my-12 lg:ml-4 ml-2 lg:font-extrabold font-black lg:text-2xl md:text-5xl text-6xl text-orange-600'>
+          <p className='lg:my-6 md:my-8 my-10 lg:ml-4 ml-2 lg:font-extrabold font-black lg:text-2xl md:text-5xl text-6xl text-orange-600'>
             Mart<span className='text-green-900'>Union</span>
           </p>  
         </div>
@@ -50,7 +49,7 @@ const [isOpen, setIsOpen] = useState(false);
         
          
           {/* Desktop Navigation */}
-        <div className='flex justify-center items-center lg:mt-[-58px] md:mt-[-100px] mt-[-110px]'>
+        <div className='flex justify-center items-center lg:mt-[-58px] md:mt-[-85px] mt-[-110px]'>
           <ul className='hidden lg:flex items-center justify-center lg:gap-6 gap-6  lg:text-base text-4xl font-normal 
                text-green-900 ml-80 '> 
             <Link href='/'>
@@ -76,7 +75,7 @@ const [isOpen, setIsOpen] = useState(false);
            
          </ul>
 
-         <div className='flex gap-26 lg:ml-0 ml-160 '>
+         <div className='flex gap-26 lg:ml-0 ml-180 '>
             <div className='lg:flex hidden'>
               <Link href='/sellerPortal'
                  className='text-white bg-orange-600 lg:text-sm text-4xl lg:font-normal font-bold
