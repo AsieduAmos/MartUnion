@@ -7,13 +7,13 @@ import Link from 'next/link'
 const Hero = () => {
   return (
     <>
-    <div className='grid lg:grid-cols-2 grid-cols-1 mt-26'>
-      <div className='bg-green-950 lg:h-90 h-130 pl-14 flex lg:w-full w-218'>
+    <div className='grid lg:grid-cols-2 grid-cols-1 lg:mt-28 mt-40'>
+      <div className='bg-white shadow-2xl lg:h-90 h-130 pl-14 flex lg:w-full w-218'>
         <div>
-          <h2 className='text-white lg:text-3xl text-5xl font-bold lg:pt-16 pt-20 lg:mb-2 mb-4  '>Find What You Love,</h2>
+          <h2 className='text-green-900 lg:text-3xl text-5xl font-bold lg:pt-16 pt-20 lg:mb-2 mb-4   '>Find What You Love,</h2>
           <h2 className='text-orange-600 lg:text-4xl text-6xl font-bold lg:mb-2 mb-4 '> Get It Fast</h2>
-          <p className='text-white lg:text-xs text-2xl lg:mb-20 mb-18'>Quality You Can Count On. Prices You Will Love.</p>
-          <Link href="" className='bg-orange-700 hover:bg-orange-800 lg:py-3 py-6 lg:px-5 px-7 text-white lg:text-xs text-2xl
+          <p className='text-green-800 lg:text-xs text-2xl lg:mb-20 mb-18'>Quality You Can Count On. Prices You Will Love.</p>
+          <Link href="" className='bg-orange-500 hover:bg-orange-700 lg:py-3 py-6 lg:px-5 px-7 text-white lg:text-xs text-2xl
            lg:font-semibold font-bold rounded-lg'>
           EXPLORE COLLECTION
           </Link>
