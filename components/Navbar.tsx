@@ -101,7 +101,7 @@ const [isOpen, setIsOpen] = useState(false);
             onClick={() => setIsOpen(false)}>Seller Portal</Link>
             <Link href="/" className=" " 
             onClick={() => setIsOpen(false)}>Home</Link>
-             <Link href="/" className=" " 
+             <Link href="/products" className=" " 
             onClick={() => setIsOpen(false)}>Products</Link>
              <Link href="/" className=" " 
             onClick={() => setIsOpen(false)}>Contact</Link>
