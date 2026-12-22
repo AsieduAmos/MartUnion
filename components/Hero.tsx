@@ -26,8 +26,8 @@ const Hero = () => {
       </div>
       
     </div>
-    <div className='shadow-lg bg-amber-100 lg:h-16 h-40 lg:w-full w-218 lg:mt-10 mt-14 rounded-lg flex lg:gap-20 gap-5
-        text-green-950 lg:text-sm text-3xl lg:font-bold font-extrabold lg:py-6 py-10 lg:px-70 px-10 '>
+    <div className='shadow-lg bg-green-900 lg:h-16 h-40 lg:w-full w-218 lg:mt-10 mt-14 rounded-lg flex lg:gap-20 gap-5
+        text-white lg:text-sm text-3xl lg:font-bold font-bold lg:py-6 py-10 lg:px-70 px-10 '>
         <p>Zero Hassle</p>
         <p>Premium Quality</p>
         <p>24/7 Suport</p>
