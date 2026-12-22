@@ -5,8 +5,8 @@ import Image from 'next/image'
 const viewProduct = () => {
   return (
 <>
-    <div className=' text-center items-center grid grid-cols-3 lg:w-3/4 w-full lg:h-16 h-28 border-y 
-        border-green-600 lg:ml-15 mb-4 mt-6'>
+    <div className=' text-center items-center grid grid-cols-3 lg:w-3/4 w-full lg:h-14 h-18 border-y 
+        border-green-600 lg:ml-15 mb-4 mt-6 '>
         <div >
            product image
         </div>
@@ -24,6 +24,7 @@ const viewProduct = () => {
           </button>
             
         </div>
+        
 
     </div>
      
