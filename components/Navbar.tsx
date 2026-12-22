@@ -40,7 +40,7 @@ const [isOpen, setIsOpen] = useState(false);
           </div>
           {/* Logo Section */}
         <div className='flex   '>
-          <Image className='lg:flex hidden lg:w-10 w-20 lg:h-10 h-20 lg:my-4 my-10 ml-20' src={icon} alt='' />
+          <Image className='lg:flex hidden lg:w-9 w-20 lg:h-9 h-20 lg:my-4 my-10 ml-20' src={icon} alt='' />
           <p className='lg:my-6 md:my-8 my-10 lg:ml-4 ml-2 lg:font-extrabold font-black lg:text-2xl md:text-5xl text-6xl text-orange-600'>
             Mart<span className='text-green-900'>Union</span>
           </p>  
@@ -77,8 +77,8 @@ const [isOpen, setIsOpen] = useState(false);
          <div className='flex gap-26 lg:ml-0 ml-180 '>
             <div className='lg:flex hidden'>
               <Link href='/sellerPortal'
-                 className='text-white bg-orange-600 lg:text-sm text-4xl lg:font-normal font-bold
-                rounded-2xl lg:ml-44 ml-90 py-2 px-3 '>
+                 className='text-white bg-orange-600 hover:bg-orange-800 lg:text-sm text-4xl lg:font-normal font-bold
+                rounded-2xl lg:ml-44 ml-90 py-2 px-3 transition '>
                Seller Portal
             </Link>
             </div>
