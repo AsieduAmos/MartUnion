@@ -16,7 +16,7 @@ const ProductCategories = () => {
 
  <>
     <div className='bg-stone-100 lg:h-110 md:h-200 sm:h-240 lg:mt-10 mt-14 mx-1 lg:w-337 w-213'>
-       <h2 className='text-green-950 lg:text-5xl text-7xl font-extrabold text-center lg:mt-10 mt-20 mb-30 '
+       <h2 className='text-green-950 lg:text-4xl text-7xl font-extrabold text-center lg:mt-10 mt-20 mb-30 '
        >Product Categories</h2>
 
        <div className='grid lg:grid-cols-8 md:grid-cols-4 grid-cols-2 gap-4 px-12 mt-16 mb-10'>
