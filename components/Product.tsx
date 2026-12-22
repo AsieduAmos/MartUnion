@@ -8,10 +8,10 @@ const Product = () => {
 
     <>
         <div className='bg-white lg:h-90 h-130 pl-8 lg:mt-10 mt-14 lg:w-337 w-213'>
-            <h2 className='text-green-950 lg:text-5xl text-7xl font-extrabold text-center lg:mt-10 mt-16 '>
+            <h2 className='text-green-950 lg:text-4xl text-7xl font-extrabold text-center lg:mt-4 mt-16 '>
                 Products
             </h2>
-            <div className='grid lg:grid-cols-5 md:grid-cols-2 grid-cols-2 lg:gap-3 gap-2 lg:px-10 sm:px-2 md:px-2 mt-16 mb-10'>
+            <div className='grid lg:grid-cols-5 md:grid-cols-2 grid-cols-2 lg:gap-3 gap-2 lg:px-10 sm:px-2 md:px-2 mt-10 mb-10'>
                 <div className='shadow-2xl rounded-b-lg bg-white lg:w-55 w-95 lg:h-70 md:h-120 h-150 mb-12'>
                     <Image 
                     src={GhanaSlippers} alt='Ghana Made Slippers For Men'  
