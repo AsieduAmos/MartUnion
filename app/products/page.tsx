@@ -1,11 +1,13 @@
 import React from 'react'
+import Product from '@/components/Product'
+
 
 const products
  = () => {
   return (
     <>
       <div>
-        products
+        <Product/>
       </div>  
 
     </>
